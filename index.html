@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Acacias de Quinta | De la quinta a tu casa</title>
+<meta name="description" content="Verduras frescas, directo a tu barrio. Armá tu pedido y envialo por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#1f2a1c;--mute:#5f6b57;--green:#2c4a2e;--sage:#8fa97e;--sage-l:#e3e9d6;--earth:#8a6a45;--line:#e1d9c6;--r:22px;
+--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161c14;--card:#1f271c;--ink:#ece6d6;--mute:#a9b3a0;--green:#b9d3a3;--sage:#7f9a6e;--sage-l:#2a3626;--earth:#d2b389;--line:#33402e;color-scheme:dark}}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.55 var(--sans)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sage);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid var(--green);background:var(--green);color:#fffdf8;font:600 1rem var(--sans);text-decoration:none;cursor:pointer}
+:root[data-x]{}
+.btn.alt{background:transparent;color:var(--green)}
+.btn:disabled{opacity:.55;cursor:wait}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{font:600 1.05rem var(--serif);letter-spacing:.14em;text-decoration:none;color:var(--green)}
+nav{display:flex;gap:26px;align-items:center}
+nav a{text-decoration:none;font-weight:500}
+nav .links{display:flex;gap:26px}
+.badge{background:var(--sage-l);color:var(--green);border-radius:999px;padding:1px 9px;font-size:.85rem;margin-left:2px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:56px 0 72px}
+.hero h1{font-size:clamp(2.8rem,7vw,5.2rem);color:var(--green)}
+.hero p{font-size:1.2rem;max-width:30ch;margin:22px 0 28px}
+.tag{display:inline-block;margin-top:18px;color:var(--earth);font-weight:500}
+.arch{aspect-ratio:4/5;border-radius:999px 999px var(--r) var(--r);background:linear-gradient(160deg,var(--sage) 0%,var(--green) 100%);overflow:hidden;position:relative}
+.arch img,.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+section{padding:64px 0}
+.head{margin-bottom:30px}
+.head h2{font-size:clamp(2rem,4.5vw,2.8rem);color:var(--green)}
+.head p{color:var(--mute);margin:8px 0 0}
+.note{background:var(--sage-l);border-radius:14px;padding:12px 16px;margin:0 0 24px;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 12px 16px;display:flex;flex-direction:column;gap:12px}
+.ph{aspect-ratio:4/3;border-radius:999px 999px 14px 14px;position:relative;overflow:hidden;display:grid;place-items:center;font:600 3.4rem var(--serif);color:rgba(31,42,28,.35)}
+.card h3{font-size:1.35rem;padding:0 6px}
+.meta{padding:0 6px;color:var(--mute);margin-top:-8px}
+.meta b{color:var(--ink);font-size:1.1rem}
+.ctl{margin:auto 6px 0;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.step{display:inline-flex;align-items:center;border:2px solid var(--green);border-radius:999px;overflow:hidden}
+.step button{width:46px;height:44px;border:0;background:transparent;color:var(--green);font:600 1.4rem var(--sans);cursor:pointer}
+.step button:active{background:var(--sage-l)}
+.step output{min-width:64px;text-align:center;font-weight:600}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;list-style:none;margin:0;padding:0}
+.how li{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.how .n{width:44px;height:44px;border-radius:50%;background:var(--green);color:#fffdf8;display:grid;place-items:center;font:600 1.2rem var(--serif);margin-bottom:14px}
+.how h3{font-size:1.3rem;margin-bottom:6px}.how p{margin:0;color:var(--mute)}
+.order{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.panel h3{font-size:1.5rem;margin-bottom:16px}
+.empty{color:var(--mute);padding:18px;border:2px dashed var(--line);border-radius:14px;text-align:center}
+.line{display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.line:last-of-type{border-bottom:0}
+.line .sub{font-weight:600;text-align:right}
+.line .acts{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center}
+.rm{background:none;border:0;color:var(--earth);font:500 .95rem var(--sans);text-decoration:underline;cursor:pointer;min-height:44px}
+.total{display:flex;justify-content:space-between;font:600 1.4rem var(--serif);padding-top:16px;border-top:2px solid var(--green);margin-top:8px}
+.small{color:var(--mute);font-size:.9rem;margin:8px 0 0}
+label{display:block;font-weight:600;margin:16px 0 6px}
+label span{font-weight:400;color:var(--mute)}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+input[aria-invalid=true]{border-color:#b3472f}
+.err{color:#b3472f;font-size:.9rem;margin:4px 0 0;min-height:1em}
+.send{width:100%;margin-top:20px}
+.msg{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--sage-l)}
+.msg pre{white-space:pre-wrap;font:.9rem/1.45 var(--sans);margin:8px 0 0}
+footer{background:var(--green);color:#f3eedf;padding:44px 0 calc(44px + env(safe-area-inset-bottom,0px));margin-top:40px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer h3{font-size:1.4rem;color:#fffdf8}footer p{margin:6px 0 0}
+footer a{color:#fffdf8}
+.fab{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:25;display:none}
+.fab .btn{width:100%;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;z-index:40;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+@media(max-width:820px){.hero,.order,.how{grid-template-columns:1fr}.hero{gap:32px;padding:32px 0 48px}.arch{max-width:340px}nav .links{display:none}section{padding:44px 0}.fab.on{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar-in">
+  <a class="logo" href="#top" id="logo"></a>
+  <nav aria-label="Principal"><span class="links"><a href="#productos">Productos</a><a href="#como">Cómo funciona</a></span>
+  <a class="btn" href="#pedido">Hacer mi pedido <span class="badge" id="navCount" hidden></span></a></nav>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <div>
+    <h1 id="h1"></h1>
+    <p>Elegí tus verduras frescas desde tu celular y recibí tu pedido cómodamente en tu casa.</p>
+    <a class="btn" href="#productos">Ver productos</a><br>
+    <span class="tag">Entregas dentro del barrio</span>
+  </div>
+  <div class="arch" id="hero" role="img" aria-label="Verduras frescas de la quinta"></div>
+</div>
+
+<section id="productos"><div class="wrap">
+  <div class="head"><h2>Lo que hay esta semana</h2><p id="frase"></p></div>
+  <p class="note" id="aviso" hidden></p>
+  <div class="grid" id="grid" aria-live="polite"><p>Cargando productos…</p></div>
+</div></section>
+
+<section id="como"><div class="wrap">
+  <div class="head"><h2>Cómo funciona</h2></div>
+  <ol class="how">
+    <li><div class="n">1</div><h3>Elegís tus verduras</h3><p>Sumás lo que necesitás desde el catálogo.</p></li>
+    <li><div class="n">2</div><h3>Enviás tu pedido por WhatsApp</h3><p>Completás tus datos y el mensaje sale armado.</p></li>
+    <li><div class="n">3</div><h3>Recibís las verduras en tu casa</h3><p id="entregas"></p></li>
+  </ol>
+</div></section>
+
+<section id="pedido"><div class="wrap">
+  <div class="head"><h2>Tu pedido</h2><p>Revisalo, completá tus datos y enviálo por WhatsApp.</p></div>
+  <div class="order">
+    <div class="panel"><h3>Productos elegidos</h3><div id="cart" aria-live="polite"></div></div>
+    <form class="panel" id="form" novalidate>
+      <h3>Tus datos</h3>
+      <label for="nombre">Nombre y apellido</label>
+      <input id="nombre" name="nombre" autocomplete="name" required aria-describedby="e1"><p class="err" id="e1"></p>
+      <label for="dir">Dirección en el barrio <span>(casa, lote o número)</span></label>
+      <input id="dir" name="dir" autocomplete="street-address" required aria-describedby="e2"><p class="err" id="e2"></p>
+      <label for="tel">Teléfono de contacto <span>(opcional)</span></label>
+      <input id="tel" name="tel" type="tel" autocomplete="tel">
+      <label for="obs">Aclaraciones <span>(opcional)</span></label>
+      <textarea id="obs" name="obs" rows="3"></textarea>
+      <button class="btn send" id="send" type="submit">Enviar pedido por WhatsApp</button>
+      <div id="status" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><h3 id="fNombre"></h3><p id="fEslogan"></p><p id="fZona"></p></div>
+  <div><p><a id="fWa" href="#">WhatsApp</a></p><p><a id="fIg" href="#">Instagram</a></p></div>
+</div></footer>
+
+<div class="fab" id="fab"><a class="btn" href="#pedido" id="fabTxt"></a></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script>
+(function(){
+"use strict";
+var C=CONFIG, KEY="acacias_pedido_v1", $=function(i){return document.getElementById(i)};
+var nf=new Intl.NumberFormat("es-AR");
+var money=function(n){return "$"+nf.format(Math.round(n))};
+var state={cart:{},form:{}};
+try{var s=JSON.parse(localStorage.getItem(KEY)||"{}");state.cart=s.cart||{};state.form=s.form||{}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+function prod(id){return C.productos.filter(function(p){return p.id===id})[0]}
+// limpia del carrito lo que ya no existe o no está disponible
+Object.keys(state.cart).forEach(function(id){var p=prod(id);if(!p||!p.disponible||!(state.cart[id]>0))delete state.cart[id]});
+function qtyTxt(p,q){
+  var n=nf.format(q);
+  if(p.unidad==="kg")return n+" kg";
+  if(p.unidad==="atado")return n+(q===1?" atado":" atados");
+  return n+(q===1?" unidad":" unidades");
+}
+function unitTxt(p){return p.unidad==="unidad"?"por unidad":p.unidad==="atado"?"por atado":"por kg"}
+function toast(t){var e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(function(){e.classList.remove("on")},1600)}
+function change(id,dir){
+  var p=prod(id),q=Math.round(((state.cart[id]||0)+dir*p.paso)*100)/100;
+  if(q<=0)delete state.cart[id];else state.cart[id]=q;
+  save();render();
+}
+function totals(){
+  var total=0,items=0,sinPrecio=false;
+  Object.keys(state.cart).forEach(function(id){var p=prod(id);items++;if(p.precio>0)total+=p.precio*state.cart[id];else sinPrecio=true});
+  return {total:total,items:items,sinPrecio:sinPrecio};
+}
+function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function btn(label,aria,fn){var b=el("button",null,label);b.type="button";b.setAttribute("aria-label",aria);b.onclick=fn;return b}
+
+function renderGrid(){
+  var g=$("grid");g.textContent="";
+  C.productos.forEach(function(p){
+    var c=el("article","card"),ph=el("div","ph",p.nombre.charAt(0));ph.style.background=p.color||"#cfd9bd";
+    var im=new Image();im.alt="";im.loading="lazy";im.src=p.imagen;im.onerror=function(){im.remove()};ph.appendChild(im);
+    c.appendChild(ph);c.appendChild(el("h3",null,p.nombre));
+    var m=el("p","meta");
+    if(p.precio>0){var b=el("b",null,money(p.precio));m.appendChild(b);m.appendChild(document.createTextNode(" "+unitTxt(p)))}
+    else m.textContent="Consultar precio ("+unitTxt(p)+")";
+    c.appendChild(m);
+    var ctl=el("div","ctl"),q=state.cart[p.id]||0;
+    if(!p.disponible){ctl.appendChild(el("span","meta","Sin stock"))}
+    else if(!q){var a=el("button","btn","Agregar");a.type="button";a.setAttribute("aria-label","Agregar "+p.nombre);a.onclick=function(){change(p.id,1);toast(p.nombre+" agregado")};ctl.appendChild(a)}
+    else{var st=el("div","step"),o=el("output",null,qtyTxt(p,q));o.setAttribute("aria-live","polite");
+      st.appendChild(btn("−","Restar "+p.nombre,function(){change(p.id,-1)}));st.appendChild(o);
+      st.appendChild(btn("+","Sumar "+p.nombre,function(){change(p.id,1)}));ctl.appendChild(st)}
+    c.appendChild(ctl);g.appendChild(c);
+  });
+}
+function renderCart(){
+  var box=$("cart");box.textContent="";var ids=Object.keys(state.cart);
+  if(!ids.length){box.appendChild(el("p","empty","Todavía no elegiste nada. Sumá verduras desde el catálogo."));return}
+  ids.forEach(function(id){
+    var p=prod(id),q=state.cart[id],l=el("div","line");
+    var n=el("div");n.appendChild(el("strong",null,p.nombre));
+    n.appendChild(el("div","small",qtyTxt(p,q)+(p.precio>0?" × "+money(p.precio):"")));
+    l.appendChild(n);l.appendChild(el("div","sub",p.precio>0?money(p.precio*q):"A confirmar"));
+    var a=el("div","acts"),st=el("div","step");
+    st.appendChild(btn("−","Restar "+p.nombre,function(){change(id,-1)}));st.appendChild(el("output",null,qtyTxt(p,q)));
+    st.appendChild(btn("+","Sumar "+p.nombre,function(){change(id,1)}));
+    var r=el("button","rm","Quitar");r.type="button";r.setAttribute("aria-label","Quitar "+p.nombre);r.onclick=function(){delete state.cart[id];save();render()};
+    a.appendChild(st);a.appendChild(r);l.appendChild(a);box.appendChild(l);
+  });
+  var t=totals(),tt=el("div","total");
+  tt.appendChild(el("span",null,t.sinPrecio?"Total parcial":"Total estimado"));tt.appendChild(el("span",null,money(t.total)));
+  box.appendChild(tt);
+  box.appendChild(el("p","small",t.sinPrecio?"Hay productos con precio a confirmar por WhatsApp. ":"El total final se confirma al coordinar la entrega."));
+}
+function renderChrome(){
+  var t=totals(),n=t.items;
+  $("navCount").hidden=!n;$("navCount").textContent=n;
+  var f=$("fab");f.classList.toggle("on",n>0);
+  $("fabTxt").textContent="Ver mi pedido · "+n+(n===1?" producto":" productos")+(t.total>0?" · "+money(t.total):"");
+}
+function render(){renderGrid();renderCart();renderChrome()}
+
+/* Textos desde la configuración */
+$("logo").textContent=C.nombre;$("h1").textContent=C.eslogan;$("frase").textContent=C.frase;
+$("entregas").textContent="Entregas: "+C.entregas+".";
+$("fNombre").textContent=C.nombre;$("fEslogan").textContent=C.eslogan;$("fZona").textContent="Zona de entrega: "+C.zona;
+document.title=C.nombre.charAt(0)+C.nombre.slice(1).toLowerCase()+" | "+C.eslogan;
+var wa=C.whatsapp?"https://wa.me/"+C.whatsapp:"";
+var fw=$("fWa"),fi=$("fIg");
+if(wa)fw.href=wa;else fw.parentNode.hidden=true;
+if(C.instagram)fi.href=C.instagram;else fi.parentNode.hidden=true;
+var hero=$("hero");if(C.heroImagen){var hi=new Image();hi.alt="";hi.src=C.heroImagen;hi.onerror=function(){hi.remove()};hero.appendChild(hi)}
+if(C.preciosDeEjemplo||!C.whatsapp){var av=$("aviso");av.hidden=false;
+  av.textContent=(C.preciosDeEjemplo?"Precios de ejemplo: se editan en config.js. ":"")+(!C.whatsapp?"Modo demostración: falta cargar el número de WhatsApp.":"")}
+
+/* Formulario */
+["nombre","dir","tel","obs"].forEach(function(k){
+  var i=$(k);i.value=state.form[k]||"";
+  i.addEventListener("input",function(){state.form[k]=i.value;save();if(i.getAttribute("aria-invalid")){i.removeAttribute("aria-invalid");var e=$(k==="nombre"?"e1":"e2");if(e)e.textContent=""}});
+});
+function buildMessage(){
+  var L=["*Pedido – "+C.nombre+"*","","*Nombre:* "+state.form.nombre.trim(),"*Dirección:* "+state.form.dir.trim()];
+  if((state.form.tel||"").trim())L.push("*Teléfono:* "+state.form.tel.trim());
+  L.push("","*Productos:*");
+  Object.keys(state.cart).forEach(function(id){
+    var p=prod(id),q=state.cart[id];
+    L.push("• "+p.nombre+" – "+qtyTxt(p,q)+(p.precio>0?" × "+money(p.precio)+" = "+money(p.precio*q):" (precio a confirmar)"));
+  });
+  var t=totals();if(t.total>0)L.push("",(t.sinPrecio?"*Total parcial:* ":"*Total estimado:* ")+money(t.total));
+  if((state.form.obs||"").trim())L.push("","*Aclaraciones:* "+state.form.obs.trim());
+  return L.join("\n");
+}
+$("form").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var st=$("status");st.textContent="";var ok=true;
+  [["nombre","e1","Escribí tu nombre y apellido."],["dir","e2","Escribí tu casa, lote o número."]].forEach(function(r){
+    var i=$(r[0]);if(!i.value.trim()){i.setAttribute("aria-invalid","true");$(r[1]).textContent=r[2];if(ok)i.focus();ok=false}});
+  if(!Object.keys(state.cart).length){st.className="msg";st.textContent="Tu pedido está vacío. Agregá al menos un producto.";ok=false}
+  if(!ok)return;
+  var msg=buildMessage(),b=$("send");b.disabled=true;b.textContent="Preparando pedido…";
+  setTimeout(function(){
+    b.disabled=false;b.textContent="Enviar pedido por WhatsApp";
+    if(!C.whatsapp){
+      st.className="msg";st.textContent="";st.appendChild(el("strong",null,"Modo demostración: no hay número de WhatsApp configurado. Este es el mensaje que se enviaría:"));
+      st.appendChild(el("pre",null,msg));return}
+    var url="https://wa.me/"+C.whatsapp+"?text="+encodeURIComponent(msg);
+    var w=window.open(url,"_blank","noopener");
+    st.className="msg";st.textContent="";
+    if(w){st.appendChild(el("p",null,"Se abrió WhatsApp con tu pedido. Tocá enviar para confirmarlo."))}
+    else{var a=el("a",null,"Abrir WhatsApp con mi pedido");a.href=url;a.target="_blank";a.rel="noopener";st.appendChild(a)}
+    if(C.mensajeGracias)st.appendChild(el("p",null,C.mensajeGracias));
+    if(C.alias){var al=el("p",null,"Para pagar por transferencia, alias: "+C.alias);al.style.fontWeight="600";st.appendChild(al)}
+  },350);
+});
+render();
+})();
+</script>
+</body>
+</html>
