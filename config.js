@@ -24,10 +24,10 @@ const CONFIG = {
   // Mientras sea true se avisa que los precios son de ejemplo. Poné false cuando cargues los reales.
   preciosDeEjemplo: true,
 
-  heroImagen: "img/hero.jpg",   // foto de portada (si falta, se ve un fondo verde)
+  heroImagen: "las acacias logo.png",   // foto de portada (si falta, se ve un fondo verde)
   // "cover" = la imagen llena toda la forma y se recorta (ideal para fotos).
   // "contain" = se ve completa sobre fondo claro (ideal para un logo).
-  heroAjuste: "cover",
+  heroAjuste: "contain",
 
   /* PRODUCTOS
      precio: número sin signo ni puntos (ej. 1500). Si es 0 no se muestra precio.
