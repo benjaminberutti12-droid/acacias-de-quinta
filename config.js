@@ -22,7 +22,7 @@ const CONFIG = {
   instagram: "",   // ← EDITAR, ej: "https://instagram.com/acaciasdequinta"
 
   // Mientras sea true se avisa que los precios son de ejemplo. Poné false cuando cargues los reales.
-  preciosDeEjemplo: true,
+  preciosDeEjemplo: false,
 
   heroImagen: "img/hero.jpg",   // foto de portada (si falta, se ve un fondo verde)
 
