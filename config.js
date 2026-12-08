@@ -6,9 +6,9 @@
 const CONFIG = {
   nombre: "ACACIAS DE QUINTA",
   eslogan: "De la quinta a tu casa",
-  frase: "Verduras frescas, directo a tu barrio",
+  frase: "Verduras frescas, directo a tu casa",
   zona: "Hudson, Buenos Aires",
-  entregas: "Martes y viernes, de 17 a 20 hs",   // ← EDITAR días y horarios
+  entregas: "Luneas a Viernes, de 12 a 19 hs",   // ← EDITAR días y horarios
 
   // WhatsApp del administrador: formato internacional, SIN +, espacios ni guiones.
   // Argentina (celular): 549 + código de área sin 0 + número sin 15.
