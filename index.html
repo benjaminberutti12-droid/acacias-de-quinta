@@ -280,6 +280,7 @@ $("form").addEventListener("submit",function(ev){
     else{var a=el("a",null,"Abrir WhatsApp con mi pedido");a.href=url;a.target="_blank";a.rel="noopener";st.appendChild(a)}
     if(C.mensajeGracias)st.appendChild(el("p",null,C.mensajeGracias));
     if(C.alias){var al=el("p",null,"Para pagar por transferencia, alias: "+C.alias);al.style.fontWeight="600";st.appendChild(al)}
+        state.cart={};state.form.obs="";$("obs").value="";save();render();
   },350);
 });
 render();
