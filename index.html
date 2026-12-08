@@ -158,8 +158,8 @@ var C=CONFIG, KEY="acacias_pedido_v1", $=function(i){return document.getElementB
 var nf=new Intl.NumberFormat("es-AR");
 var money=function(n){return "$"+nf.format(Math.round(n))};
 var state={cart:{},form:{}};
-try{var s=JSON.parse(localStorage.getItem(KEY)||"{}");state.cart=s.cart||{};state.form=s.form||{}}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+try{localStorage.removeItem(KEY)}catch(e){} // al recargar, todo empieza vacío
+function save(){} // no se guarda nada entre recargas
 function prod(id){return C.productos.filter(function(p){return p.id===id})[0]}
 // limpia del carrito lo que ya no existe o no está disponible
 Object.keys(state.cart).forEach(function(id){var p=prod(id);if(!p||!p.disponible||!(state.cart[id]>0))delete state.cart[id]});
@@ -239,7 +239,7 @@ var wa=C.whatsapp?"https://wa.me/"+C.whatsapp:"";
 var fw=$("fWa"),fi=$("fIg");
 if(wa)fw.href=wa;else fw.parentNode.hidden=true;
 if(C.instagram)fi.href=C.instagram;else fi.parentNode.hidden=true;
-var hero=$("hero");if(C.heroImagen){var hi=new Image();hi.alt="";hi.src=C.heroImagen;hi.onerror=function(){hi.remove()};hero.appendChild(hi)}
+var hero=$("hero");if(C.heroImagen){var hi=new Image();hi.alt="";hi.src=C.heroImagen;if(C.heroAjuste==="contain"){hi.style.objectFit="contain";hi.style.padding="12%";hero.style.background="var(--card)";hero.style.border="1px solid var(--line)"}hi.onerror=function(){hi.remove()};hero.appendChild(hi)}
 if(C.preciosDeEjemplo||!C.whatsapp){var av=$("aviso");av.hidden=false;
   av.textContent=(C.preciosDeEjemplo?"Precios de ejemplo: se editan en config.js. ":"")+(!C.whatsapp?"Modo demostración: falta cargar el número de WhatsApp.":"")}
 
@@ -280,7 +280,7 @@ $("form").addEventListener("submit",function(ev){
     else{var a=el("a",null,"Abrir WhatsApp con mi pedido");a.href=url;a.target="_blank";a.rel="noopener";st.appendChild(a)}
     if(C.mensajeGracias)st.appendChild(el("p",null,C.mensajeGracias));
     if(C.alias){var al=el("p",null,"Para pagar por transferencia, alias: "+C.alias);al.style.fontWeight="600";st.appendChild(al)}
-        state.cart={};state.form.obs="";$("obs").value="";save();render();
+    state.cart={};state.form={};["nombre","dir","tel","obs"].forEach(function(k){$(k).value=""});render(); // vacía todo tras enviar
   },350);
 });
 render();

@@ -6,9 +6,9 @@
 const CONFIG = {
   nombre: "ACACIAS DE QUINTA",
   eslogan: "De la quinta a tu casa",
-  frase: "Verduras frescas, directo a tu casa",
+  frase: "Verduras frescas, directo a tu barrio",
   zona: "Hudson, Buenos Aires",
-  entregas: "Luneas a Viernes, de 17 a 20 hs",   // ← EDITAR días y horarios
+  entregas: "Martes y viernes, de 17 a 20 hs",   // ← EDITAR días y horarios
 
   // WhatsApp del administrador: formato internacional, SIN +, espacios ni guiones.
   // Argentina (celular): 549 + código de área sin 0 + número sin 15.
@@ -22,9 +22,12 @@ const CONFIG = {
   instagram: "",   // ← EDITAR, ej: "https://instagram.com/acaciasdequinta"
 
   // Mientras sea true se avisa que los precios son de ejemplo. Poné false cuando cargues los reales.
-  preciosDeEjemplo: false,
+  preciosDeEjemplo: true,
 
   heroImagen: "img/hero.jpg",   // foto de portada (si falta, se ve un fondo verde)
+  // "cover" = la imagen llena toda la forma y se recorta (ideal para fotos).
+  // "contain" = se ve completa sobre fondo claro (ideal para un logo).
+  heroAjuste: "cover",
 
   /* PRODUCTOS
      precio: número sin signo ni puntos (ej. 1500). Si es 0 no se muestra precio.
